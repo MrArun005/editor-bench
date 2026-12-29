@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+*.xml
+galla-backup*.json
+galla-entries*.csv
+*.xlsx
+*.xls
+*.csv
