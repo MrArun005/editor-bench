@@ -23,6 +23,12 @@ It picks out the amount, date, payee, category, account and, when present, the t
 You check the list before anything is added. Doubtful entries and amounts in another currency start unticked.
 OTPs, failed payments, due reminders and offers are left out, and are listed with the reason.
 
+## Bank SMS on iPhone
+
+iOS does not let apps or pages read SMS. Home > Bank SMS on iPhone shows how to set up Apple's Shortcuts instead:
+automations append each bank message to `galla.txt` in iCloud Drive, and a home-screen shortcut opens the app with them
+in the link after `#`, which browsers do not send to the server. Links without this browser's key are shown for review, never added directly.
+
 ## Import CSV or Excel
 
 Home > Import CSV/Excel, or drop a file on the page. It takes `.xlsx`, `.csv`, `.tsv`, and `.xls` files that are really web pages (many banks send these).
